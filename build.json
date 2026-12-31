@@ -49,6 +49,13 @@
       "size": 452709
     },
     {
+      "name": "Okruga Granta",
+      "filename": "granta-0.1.6.jar",
+      "url": "https://raw.githubusercontent.com/zxeinc/okruga_mods/main/granta-0.1.6.jar",
+      "sha512": "ca978f854adf3cdd468a51cc609cc1f36ccecbe2e3647203c255fa76a317577d0a87c1a9f20ea1f879b00fd430881dd8641c938c3d5bef5481ad3bb12b1e82b7",
+      "size": 4393863
+    },
+    {
       "name": "Mod Menu",
       "filename": "modmenu-22.0.0-rc.3.jar",
       "url": "https://raw.githubusercontent.com/zxeinc/okruga_mods/main/modmenu-22.0.0-rc.3.jar",
@@ -61,6 +68,13 @@
       "url": "https://raw.githubusercontent.com/zxeinc/okruga_mods/main/notenoughanimations-fabric-1.12.8-mc26.4.jar",
       "sha512": "d264a7bbf0083f2f2d4dbc9c44fd36682797574eb63bae874d326ca9d515ddc8d53ce7a050b3a26f71552908d14316a14e80b2e293d25234f147c236e308d19c",
       "size": 1869542
+    },
+    {
+      "name": "Okruga: Gryaznulka",
+      "filename": "okruga_gryaznulka-1.2.5.jar",
+      "url": "https://raw.githubusercontent.com/zxeinc/okruga_mods/main/okruga_gryaznulka-1.2.5.jar",
+      "sha512": "144f408ebb43bacd05d8db6e591995cd911b4127a3852b18294c45defec31f08ca8fae21b1e0b1d341d7957d5e3816b07d88e110cf6b7ece2c672770287d2c52",
+      "size": 1640374
     },
     {
       "name": "Okruga Media",
