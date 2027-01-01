@@ -71,10 +71,10 @@
     },
     {
       "name": "Okruga: Gryaznulka",
-      "filename": "okruga_gryaznulka-1.2.10.jar",
-      "url": "https://raw.githubusercontent.com/zxeinc/okruga_mods/main/okruga_gryaznulka-1.2.10.jar",
-      "sha512": "facbd6cd4fc244e1312e96225a79e177bd19d76b4cd2a164bbaf6fcbe9b58164f48cb393247d8433293e02d1f8b66ab3c261d71dfd0ca5704ac3c2082fb54394",
-      "size": 2731094
+      "filename": "okruga_gryaznulka-1.2.11.jar",
+      "url": "https://raw.githubusercontent.com/zxeinc/okruga_mods/main/okruga_gryaznulka-1.2.11.jar",
+      "sha512": "3ee7ce85b0f2f240c62df0b1290456c169203faf4df68ef786b821ee0becb5751a7e763eae902f640c17dba2de2f7237fb02399c649f0f84b584abc389ffbd9c",
+      "size": 2731967
     },
     {
       "name": "Okruga Media",
